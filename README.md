@@ -147,30 +147,30 @@ thai-econ-pipeline/
 
 ---
 
-## Data Quality
+## Data Quality (Soda Core)
 
-Data quality is enforced both inside dbt (`not_null`, `unique`, `relationships` to `dim_currency`, positive rate checks, and `min_rate <= avg_rate <= max_rate` assertions) and via **Soda Core** (`soda-core-postgres`) in `quality/`:
+Data quality is enforced both inside dbt (`not_null`, `unique`, `relationships` to `dim_currency`, positive rate checks, and `min_rate <= avg_rate <= max_rate` assertions) and via **Soda Core** (`soda-core-postgres`) under `quality/` against two Postgres data sources (`thai_econ_raw` on schema `raw`, `thai_econ_marts` on schema `marts`) configured from `POSTGRES_*` environment variables in `quality/configuration.yml`:
 
-- **`raw.fx_rates` checks:**
-  - `row_count > 0`
-  - Zero duplicates on primary key `(rate_date, base_currency, quote_currency, source)`
-  - `rate` within valid bounds (`0.01` to `1000`)
-  - Ingestion freshness on `ingested_at`
-  - Weekday continuity: no currency missing more than 3 consecutive weekdays
-- **`marts.fct_fx_monthly` checks:**
-  - `row_count > 0`
-  - Zero duplicates on `(month, base_currency)`
-  - `avg_rate` within valid bounds (`0.01` to `1000`)
+- **`raw.fx_rates`** (`quality/checks/raw_fx_checks.yml`):
+  - Non-empty table (`row_count > 0`)
+  - No duplicate primary keys `(rate_date, base_currency, quote_currency, source)`
+  - Plausible THB exchange rate range (`0.01 <= rate <= 1000`)
+  - Freshness (`freshness(ingested_at) < 2d` — passes on fixture data ingested right before the check because `ingested_at` is stamped `NOW()` on upsert)
+  - Continuity: no more than 3 consecutive missing weekdays per `base_currency` (custom SQL `generate_series` check)
+- **`marts.fct_fx_monthly`** (`quality/checks/marts_fx_checks.yml`):
+  - Non-empty table (`row_count > 0`)
+  - No duplicates on `(month, base_currency)`
+  - Plausible monthly average rate range (`0.01 <= avg_rate <= 1000`)
 
-Run the Soda Core suite locally or via Docker:
+Run all checks (returns exit code `0` on pass, `1` on any failure/error):
 
 ```bash
-python -m quality.run
+python -m quality.run            # runs both raw and marts suites
+python -m quality.run --suite raw
+python -m quality.run --suite marts
 # or via Docker Compose:
 make quality
 ```
-
-Exit code `0` indicates all checks passed; any failure or scan error returns a non-zero exit code and fails the Dagster asset check / CI job.
 
 ---
 
