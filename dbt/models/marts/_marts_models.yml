@@ -1,0 +1,131 @@
+version: 2
+
+models:
+  - name: fct_fx_daily
+    description: >
+      Daily foreign exchange fact table in Thai Baht (THB) with day-over-day
+      percentage change computed over consecutive available trading days per
+      (base_currency, quote_currency).
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - rate_date
+              - base_currency
+              - quote_currency
+    columns:
+      - name: rate_date
+        description: "Trading/observation date of the exchange rate."
+        data_tests:
+          - not_null
+      - name: base_currency
+        description: "ISO 4217 3-letter base currency code."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_currency')
+                field: code
+      - name: quote_currency
+        description: "ISO 4217 3-letter quote currency code (THB)."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_currency')
+                field: code
+      - name: rate
+        description: "Exchange rate as THB per 1 unit of base_currency."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: source
+        description: "Winning ingestion source for this observation ('bot', 'frankfurter', etc.)."
+        data_tests:
+          - not_null
+      - name: dod_pct_change
+        description: >
+          Day-over-day percentage change relative to the previous trading day's rate
+          for the same currency pair, rounded to 4 decimal places. NULL on the first
+          available observation date.
+
+  - name: fct_fx_monthly
+    description: >
+      Monthly aggregated THB foreign exchange fact table providing average, min, max,
+      opening (first), and closing (last) rates, trading day counts, and month-over-month
+      percentage change in average rate per base currency.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - month
+              - base_currency
+    columns:
+      - name: month
+        description: "First calendar day of the month (YYYY-MM-01)."
+        data_tests:
+          - not_null
+      - name: base_currency
+        description: "ISO 4217 3-letter base currency code."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_currency')
+                field: code
+      - name: avg_rate
+        description: "Monthly arithmetic mean exchange rate in THB (rounded to 6 decimal places)."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: min_rate
+        description: "Lowest daily exchange rate observed during the month."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: max_rate
+        description: "Highest daily exchange rate observed during the month."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: first_rate
+        description: "Exchange rate on the earliest trading day of the month."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: last_rate
+        description: "Exchange rate on the latest trading day of the month."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: trading_days
+        description: "Number of daily rate observations recorded in the month."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: mom_pct_change
+        description: >
+          Month-over-month percentage change in avg_rate relative to the prior month
+          for the same base_currency, rounded to 4 decimal places. NULL on the first
+          available month.

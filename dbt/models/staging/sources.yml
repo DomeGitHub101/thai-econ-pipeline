@@ -1,0 +1,48 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Raw landing schema populated by the Python ingestion service (`ingest/`).
+    schema: raw
+    tables:
+      - name: fx_rates
+        description: >
+          Daily foreign exchange rates quoted in Thai Baht (THB per 1 unit of base_currency),
+          ingested from Bank of Thailand (BOT), Frankfurter, or offline fixtures.
+          Note on freshness: FX markets are closed on weekends and Thai bank holidays
+          (skip-weekends behavior); thresholds of warn after 2 days and error after 5 days
+          accommodate standard weekend and holiday gaps without false alerts.
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 2
+            period: day
+          error_after:
+            count: 5
+            period: day
+        columns:
+          - name: rate_date
+            description: "Observation date of the exchange rate (YYYY-MM-DD)."
+            data_tests:
+              - not_null
+          - name: base_currency
+            description: "ISO 4217 3-letter base currency code (e.g., USD, EUR, JPY, CNY, GBP)."
+            data_tests:
+              - not_null
+          - name: quote_currency
+            description: "ISO 4217 3-letter quote currency code. Always 'THB'."
+            data_tests:
+              - not_null
+          - name: rate
+            description: "Exchange rate expressed as THB per 1 unit of base_currency."
+            data_tests:
+              - not_null
+          - name: source
+            description: "Ingestion source identifier ('bot', 'frankfurter', or 'fixture')."
+            data_tests:
+              - not_null
+          - name: ingested_at
+            description: "UTC timestamp when the record was upserted into raw.fx_rates."
+            data_tests:
+              - not_null
