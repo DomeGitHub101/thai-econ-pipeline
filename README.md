@@ -176,11 +176,15 @@ make quality
 
 ## Screenshots
 
-> _Placeholder: add screenshots after running `make demo` locally._
+### Dagster Global Asset Lineage (`ingest` → `dbt_staging` → `dbt_marts`)
+All 5 assets materialized with 41/41 dbt & Soda Core asset checks passing:
 
-- **Dagster Asset Lineage Graph:** `docs/images/dagster-lineage.png` _(coming soon)_
-- **Dagster Daily Schedule (`08:00 Asia/Bangkok`) & Run History:** `docs/images/dagster-runs.png` _(coming soon)_
-- **Soda Core Quality Check Output:** `docs/images/soda-checks.png` _(coming soon)_
+![Dagster Asset Lineage](docs/images/dagster-lineage.png)
+
+### Dagster Pipeline Run & Soda Core Asset Check Verification
+End-to-end execution (`5 assets`, `41 checks`, `RUN_SUCCESS`) including live Soda Core quality verification on `raw.fx_rates` and `marts.fct_fx_monthly`:
+
+![Dagster Run Success](docs/images/dagster-run.png)
 
 ---
 
