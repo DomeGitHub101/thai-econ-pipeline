@@ -1,0 +1,102 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-econ}
+      POSTGRES_USER: ${POSTGRES_USER:-econ_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_local_env}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-econ_user} -d ${POSTGRES_DB:-econ}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  ingest:
+    build:
+      context: ./ingest
+      dockerfile: Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: ${POSTGRES_DB:-econ}
+      POSTGRES_USER: ${POSTGRES_USER:-econ_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_local_env}
+      INGEST_SOURCE: ${INGEST_SOURCE:-frankfurter}
+      BOT_API_TOKEN: ${BOT_API_TOKEN:-}
+      FX_BASES: ${FX_BASES:-USD,EUR,JPY,CNY,GBP}
+      FX_START_DATE: ${FX_START_DATE:-2023-01-01}
+    restart: "no"
+
+  dbt:
+    build:
+      context: ./dbt
+      dockerfile: Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ingest:
+        condition: service_completed_successfully
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: ${POSTGRES_DB:-econ}
+      POSTGRES_USER: ${POSTGRES_USER:-econ_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_local_env}
+      DBT_PROFILES_DIR: /app
+    command: ["dbt", "build", "--profiles-dir", "/app"]
+    restart: "no"
+
+  dagster-webserver:
+    build:
+      context: .
+      dockerfile: orchestration/Dockerfile
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: ${POSTGRES_DB:-econ}
+      POSTGRES_USER: ${POSTGRES_USER:-econ_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_local_env}
+      INGEST_SOURCE: ${INGEST_SOURCE:-frankfurter}
+      BOT_API_TOKEN: ${BOT_API_TOKEN:-}
+      FX_BASES: ${FX_BASES:-USD,EUR,JPY,CNY,GBP}
+      FX_START_DATE: ${FX_START_DATE:-2023-01-01}
+      DAGSTER_HOME: /opt/dagster/dagster_home
+    command: ["dagster-webserver", "-h", "0.0.0.0", "-p", "3000", "-w", "/opt/dagster/dagster_home/workspace.yaml"]
+    restart: unless-stopped
+
+  dagster-daemon:
+    build:
+      context: .
+      dockerfile: orchestration/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: ${POSTGRES_DB:-econ}
+      POSTGRES_USER: ${POSTGRES_USER:-econ_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_local_env}
+      INGEST_SOURCE: ${INGEST_SOURCE:-frankfurter}
+      BOT_API_TOKEN: ${BOT_API_TOKEN:-}
+      FX_BASES: ${FX_BASES:-USD,EUR,JPY,CNY,GBP}
+      FX_START_DATE: ${FX_START_DATE:-2023-01-01}
+      DAGSTER_HOME: /opt/dagster/dagster_home
+    command: ["dagster-daemon", "run", "-w", "/opt/dagster/dagster_home/workspace.yaml"]
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
