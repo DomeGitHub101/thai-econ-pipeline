@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thai-econ-orchestration"
+version = "0.1.0"
+description = "Dagster orchestration for the Thai Economic Indicators (FX) ELT pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "dagster>=1.9.0,<2.0.0",
+    "dagster-webserver>=1.9.0,<2.0.0",
+    "dagster-postgres>=0.25.0,<1.0.0",
+    "dagster-dbt>=0.25.0,<1.0.0",
+    "dbt-postgres>=1.9.0,<2.0.0",
+    "python-dotenv>=1.0.0",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["thai_econ_orchestration*"]
+
+[tool.setuptools.package-data]
+thai_econ_orchestration = ["fallback_manifest.json", "fallback_dbt_project/*.yml"]
+
+[tool.dagster]
+module_name = "thai_econ_orchestration"
+code_location_name = "thai_econ_orchestration"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: marks tests requiring a live Postgres database or external services",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

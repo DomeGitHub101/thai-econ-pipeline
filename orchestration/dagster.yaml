@@ -1,0 +1,54 @@
+run_storage:
+  module: dagster_postgres.run_storage
+  class: PostgresRunStorage
+  config:
+    postgres_db:
+      hostname:
+        env: POSTGRES_HOST
+      port:
+        env: POSTGRES_PORT
+      db_name:
+        env: POSTGRES_DB
+      username:
+        env: POSTGRES_USER
+      password:
+        env: POSTGRES_PASSWORD
+
+event_log_storage:
+  module: dagster_postgres.event_log
+  class: PostgresEventLogStorage
+  config:
+    postgres_db:
+      hostname:
+        env: POSTGRES_HOST
+      port:
+        env: POSTGRES_PORT
+      db_name:
+        env: POSTGRES_DB
+      username:
+        env: POSTGRES_USER
+      password:
+        env: POSTGRES_PASSWORD
+
+schedule_storage:
+  module: dagster_postgres.schedule_storage
+  class: PostgresScheduleStorage
+  config:
+    postgres_db:
+      hostname:
+        env: POSTGRES_HOST
+      port:
+        env: POSTGRES_PORT
+      db_name:
+        env: POSTGRES_DB
+      username:
+        env: POSTGRES_USER
+      password:
+        env: POSTGRES_PASSWORD
+
+run_coordinator:
+  module: dagster.core.run_coordinator
+  class: QueuedRunCoordinator
+
+telemetry:
+  enabled: false
