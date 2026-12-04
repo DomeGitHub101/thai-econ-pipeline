@@ -1,0 +1,76 @@
+# SodaCL data quality checks for raw.fx_rates (data_source: thai_econ_raw)
+#
+# Freshness note:
+#   The freshness check evaluates `ingested_at` (set to NOW() on every ingest upsert).
+#   Because fixture data loaded right before running quality checks receives a current
+#   `ingested_at` timestamp, `freshness(ingested_at) < 2d` passes identically on both
+#   live daily runs and fixture-based CI runs.
+
+checks for fx_rates:
+  - row_count > 0:
+      name: raw.fx_rates is not empty
+
+  - duplicate_count(rate_date, base_currency, quote_currency, source) = 0:
+      name: No duplicate primary keys in raw.fx_rates
+
+  - invalid_count(rate) = 0:
+      name: FX rate within plausible THB range (0.01 to 1000)
+      valid min: 0.01
+      valid max: 1000
+
+  - freshness(ingested_at) < 2d:
+      name: raw.fx_rates ingested within the last 2 days
+
+  - failed rows:
+      name: No more than 3 consecutive missing weekdays per base_currency
+      fail query: |
+        WITH currency_bounds AS (
+            SELECT
+                base_currency,
+                MIN(rate_date) AS min_date,
+                MAX(rate_date) AS max_date
+            FROM raw.fx_rates
+            GROUP BY base_currency
+        ),
+        all_weekdays AS (
+            SELECT
+                cb.base_currency,
+                gs::date AS weekday_date,
+                ROW_NUMBER() OVER (
+                    PARTITION BY cb.base_currency
+                    ORDER BY gs::date
+                ) AS weekday_idx
+            FROM currency_bounds cb
+            CROSS JOIN LATERAL generate_series(
+                cb.min_date,
+                cb.max_date,
+                INTERVAL '1 day'
+            ) AS gs
+            WHERE EXTRACT(ISODOW FROM gs) BETWEEN 1 AND 5
+        ),
+        present_dates AS (
+            SELECT DISTINCT base_currency, rate_date
+            FROM raw.fx_rates
+        ),
+        missing_weekdays AS (
+            SELECT
+                aw.base_currency,
+                aw.weekday_date,
+                aw.weekday_idx - ROW_NUMBER() OVER (
+                    PARTITION BY aw.base_currency
+                    ORDER BY aw.weekday_idx
+                ) AS gap_group
+            FROM all_weekdays aw
+            LEFT JOIN present_dates pd
+                ON aw.base_currency = pd.base_currency
+               AND aw.weekday_date = pd.rate_date
+            WHERE pd.rate_date IS NULL
+        )
+        SELECT
+            base_currency,
+            MIN(weekday_date) AS gap_start,
+            MAX(weekday_date) AS gap_end,
+            COUNT(*) AS consecutive_missing_weekdays
+        FROM missing_weekdays
+        GROUP BY base_currency, gap_group
+        HAVING COUNT(*) > 3

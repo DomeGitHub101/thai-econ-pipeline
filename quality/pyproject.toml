@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thai-econ-quality"
+version = "0.1.0"
+description = "Soda Core data quality checks for the Thai Economic Indicators pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "soda-core-postgres>=3.5.0,<4.0",
+    "python-dotenv>=1.0.0",
+    "PyYAML>=6.0",
+    # soda-core imports distutils.util.strtobool, which was removed from stdlib in Python 3.12
+    "setuptools>=68.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[tool.setuptools]
+packages = ["quality"]
+package-dir = {"quality" = "."}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: tests requiring a live PostgreSQL database with raw and marts tables",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

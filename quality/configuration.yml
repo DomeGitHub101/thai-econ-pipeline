@@ -1,0 +1,22 @@
+# Soda Core Postgres data source configuration.
+# Connection values are resolved from environment variables defined in CONTRACTS.md.
+# Separate data sources per schema ensure Soda Core resolves metadata and table
+# checks cleanly against both `raw` and `marts` schemas in PostgreSQL.
+
+data_source thai_econ_raw:
+  type: postgres
+  host: ${POSTGRES_HOST}
+  port: ${POSTGRES_PORT}
+  username: ${POSTGRES_USER}
+  password: ${POSTGRES_PASSWORD}
+  database: ${POSTGRES_DB}
+  schema: raw
+
+data_source thai_econ_marts:
+  type: postgres
+  host: ${POSTGRES_HOST}
+  port: ${POSTGRES_PORT}
+  username: ${POSTGRES_USER}
+  password: ${POSTGRES_PASSWORD}
+  database: ${POSTGRES_DB}
+  schema: marts

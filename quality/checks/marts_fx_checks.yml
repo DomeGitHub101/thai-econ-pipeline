@@ -1,0 +1,13 @@
+# SodaCL data quality checks for marts.fct_fx_monthly (data_source: thai_econ_marts)
+
+checks for fct_fx_monthly:
+  - row_count > 0:
+      name: marts.fct_fx_monthly is not empty
+
+  - duplicate_count(month, base_currency) = 0:
+      name: No duplicate (month, base_currency) rows in marts.fct_fx_monthly
+
+  - invalid_count(avg_rate) = 0:
+      name: Monthly average FX rate within plausible THB range (0.01 to 1000)
+      valid min: 0.01
+      valid max: 1000
