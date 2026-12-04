@@ -1,0 +1,1922 @@
+[
+  {
+    "rate_date": "2026-01-01",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.517500"
+  },
+  {
+    "rate_date": "2026-01-01",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.282500"
+  },
+  {
+    "rate_date": "2026-01-01",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.229675"
+  },
+  {
+    "rate_date": "2026-01-01",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.770500"
+  },
+  {
+    "rate_date": "2026-01-01",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.897500"
+  },
+  {
+    "rate_date": "2026-01-02",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.556504"
+  },
+  {
+    "rate_date": "2026-01-02",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.325060"
+  },
+  {
+    "rate_date": "2026-01-02",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230148"
+  },
+  {
+    "rate_date": "2026-01-02",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.775260"
+  },
+  {
+    "rate_date": "2026-01-02",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.959824"
+  },
+  {
+    "rate_date": "2026-01-05",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.592361"
+  },
+  {
+    "rate_date": "2026-01-05",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.364602"
+  },
+  {
+    "rate_date": "2026-01-05",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230572"
+  },
+  {
+    "rate_date": "2026-01-05",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.779728"
+  },
+  {
+    "rate_date": "2026-01-05",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.016500"
+  },
+  {
+    "rate_date": "2026-01-06",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.624927"
+  },
+  {
+    "rate_date": "2026-01-06",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.400983"
+  },
+  {
+    "rate_date": "2026-01-06",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230948"
+  },
+  {
+    "rate_date": "2026-01-06",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.783891"
+  },
+  {
+    "rate_date": "2026-01-06",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.067285"
+  },
+  {
+    "rate_date": "2026-01-07",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.654177"
+  },
+  {
+    "rate_date": "2026-01-07",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.434157"
+  },
+  {
+    "rate_date": "2026-01-07",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231275"
+  },
+  {
+    "rate_date": "2026-01-07",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.787742"
+  },
+  {
+    "rate_date": "2026-01-07",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.112189"
+  },
+  {
+    "rate_date": "2026-01-08",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.680195"
+  },
+  {
+    "rate_date": "2026-01-08",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.464160"
+  },
+  {
+    "rate_date": "2026-01-08",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231555"
+  },
+  {
+    "rate_date": "2026-01-08",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.791281"
+  },
+  {
+    "rate_date": "2026-01-08",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.151454"
+  },
+  {
+    "rate_date": "2026-01-09",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.703157"
+  },
+  {
+    "rate_date": "2026-01-09",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.491106"
+  },
+  {
+    "rate_date": "2026-01-09",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231795"
+  },
+  {
+    "rate_date": "2026-01-09",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.794513"
+  },
+  {
+    "rate_date": "2026-01-09",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.185508"
+  },
+  {
+    "rate_date": "2026-01-12",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.723316"
+  },
+  {
+    "rate_date": "2026-01-12",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.515173"
+  },
+  {
+    "rate_date": "2026-01-12",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231998"
+  },
+  {
+    "rate_date": "2026-01-12",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.797452"
+  },
+  {
+    "rate_date": "2026-01-12",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.214920"
+  },
+  {
+    "rate_date": "2026-01-13",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.740979"
+  },
+  {
+    "rate_date": "2026-01-13",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.536595"
+  },
+  {
+    "rate_date": "2026-01-13",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232173"
+  },
+  {
+    "rate_date": "2026-01-13",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.800113"
+  },
+  {
+    "rate_date": "2026-01-13",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.240350"
+  },
+  {
+    "rate_date": "2026-01-14",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.756485"
+  },
+  {
+    "rate_date": "2026-01-14",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.555641"
+  },
+  {
+    "rate_date": "2026-01-14",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232324"
+  },
+  {
+    "rate_date": "2026-01-14",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.802516"
+  },
+  {
+    "rate_date": "2026-01-14",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.262487"
+  },
+  {
+    "rate_date": "2026-01-15",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.770183"
+  },
+  {
+    "rate_date": "2026-01-15",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.572604"
+  },
+  {
+    "rate_date": "2026-01-15",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232458"
+  },
+  {
+    "rate_date": "2026-01-15",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.804684"
+  },
+  {
+    "rate_date": "2026-01-15",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.281994"
+  },
+  {
+    "rate_date": "2026-01-16",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.782408"
+  },
+  {
+    "rate_date": "2026-01-16",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.587784"
+  },
+  {
+    "rate_date": "2026-01-16",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232578"
+  },
+  {
+    "rate_date": "2026-01-16",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.806641"
+  },
+  {
+    "rate_date": "2026-01-16",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.299458"
+  },
+  {
+    "rate_date": "2026-01-19",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.793457"
+  },
+  {
+    "rate_date": "2026-01-19",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.601472"
+  },
+  {
+    "rate_date": "2026-01-19",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232688"
+  },
+  {
+    "rate_date": "2026-01-19",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.808414"
+  },
+  {
+    "rate_date": "2026-01-19",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.315338"
+  },
+  {
+    "rate_date": "2026-01-20",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.803575"
+  },
+  {
+    "rate_date": "2026-01-20",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.613935"
+  },
+  {
+    "rate_date": "2026-01-20",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232788"
+  },
+  {
+    "rate_date": "2026-01-20",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.810028"
+  },
+  {
+    "rate_date": "2026-01-20",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.329931"
+  },
+  {
+    "rate_date": "2026-01-21",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.812933"
+  },
+  {
+    "rate_date": "2026-01-21",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.625403"
+  },
+  {
+    "rate_date": "2026-01-21",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232876"
+  },
+  {
+    "rate_date": "2026-01-21",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.811506"
+  },
+  {
+    "rate_date": "2026-01-21",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.343342"
+  },
+  {
+    "rate_date": "2026-01-22",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.821621"
+  },
+  {
+    "rate_date": "2026-01-22",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.636055"
+  },
+  {
+    "rate_date": "2026-01-22",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232950"
+  },
+  {
+    "rate_date": "2026-01-22",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.812871"
+  },
+  {
+    "rate_date": "2026-01-22",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.355472"
+  },
+  {
+    "rate_date": "2026-01-23",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.829634"
+  },
+  {
+    "rate_date": "2026-01-23",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.646014"
+  },
+  {
+    "rate_date": "2026-01-23",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.233004"
+  },
+  {
+    "rate_date": "2026-01-23",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.814142"
+  },
+  {
+    "rate_date": "2026-01-23",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.366017"
+  },
+  {
+    "rate_date": "2026-01-26",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.836876"
+  },
+  {
+    "rate_date": "2026-01-26",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.655333"
+  },
+  {
+    "rate_date": "2026-01-26",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.233030"
+  },
+  {
+    "rate_date": "2026-01-26",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.815334"
+  },
+  {
+    "rate_date": "2026-01-26",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.374478"
+  },
+  {
+    "rate_date": "2026-01-27",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.843158"
+  },
+  {
+    "rate_date": "2026-01-27",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.663997"
+  },
+  {
+    "rate_date": "2026-01-27",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.233022"
+  },
+  {
+    "rate_date": "2026-01-27",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.816456"
+  },
+  {
+    "rate_date": "2026-01-27",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.380191"
+  },
+  {
+    "rate_date": "2026-01-28",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.848205"
+  },
+  {
+    "rate_date": "2026-01-28",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.671918"
+  },
+  {
+    "rate_date": "2026-01-28",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232971"
+  },
+  {
+    "rate_date": "2026-01-28",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.817516"
+  },
+  {
+    "rate_date": "2026-01-28",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.382361"
+  },
+  {
+    "rate_date": "2026-01-29",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.851671"
+  },
+  {
+    "rate_date": "2026-01-29",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.678937"
+  },
+  {
+    "rate_date": "2026-01-29",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232868"
+  },
+  {
+    "rate_date": "2026-01-29",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.818514"
+  },
+  {
+    "rate_date": "2026-01-29",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.380108"
+  },
+  {
+    "rate_date": "2026-01-30",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.853150"
+  },
+  {
+    "rate_date": "2026-01-30",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.684831"
+  },
+  {
+    "rate_date": "2026-01-30",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232707"
+  },
+  {
+    "rate_date": "2026-01-30",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.819444"
+  },
+  {
+    "rate_date": "2026-01-30",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.372527"
+  },
+  {
+    "rate_date": "2026-02-02",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.852200"
+  },
+  {
+    "rate_date": "2026-02-02",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.689317"
+  },
+  {
+    "rate_date": "2026-02-02",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232481"
+  },
+  {
+    "rate_date": "2026-02-02",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.820297"
+  },
+  {
+    "rate_date": "2026-02-02",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.358736"
+  },
+  {
+    "rate_date": "2026-02-03",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.848364"
+  },
+  {
+    "rate_date": "2026-02-03",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.692065"
+  },
+  {
+    "rate_date": "2026-02-03",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.232187"
+  },
+  {
+    "rate_date": "2026-02-03",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.821058"
+  },
+  {
+    "rate_date": "2026-02-03",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.337946"
+  },
+  {
+    "rate_date": "2026-02-04",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.841189"
+  },
+  {
+    "rate_date": "2026-02-04",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.692709"
+  },
+  {
+    "rate_date": "2026-02-04",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231824"
+  },
+  {
+    "rate_date": "2026-02-04",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.821706"
+  },
+  {
+    "rate_date": "2026-02-04",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.309508"
+  },
+  {
+    "rate_date": "2026-02-05",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.830257"
+  },
+  {
+    "rate_date": "2026-02-05",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.690861"
+  },
+  {
+    "rate_date": "2026-02-05",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231392"
+  },
+  {
+    "rate_date": "2026-02-05",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.822217"
+  },
+  {
+    "rate_date": "2026-02-05",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.272973"
+  },
+  {
+    "rate_date": "2026-02-06",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.815205"
+  },
+  {
+    "rate_date": "2026-02-06",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.686126"
+  },
+  {
+    "rate_date": "2026-02-06",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230896"
+  },
+  {
+    "rate_date": "2026-02-06",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.822562"
+  },
+  {
+    "rate_date": "2026-02-06",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.228129"
+  },
+  {
+    "rate_date": "2026-02-09",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.795747"
+  },
+  {
+    "rate_date": "2026-02-09",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.678120"
+  },
+  {
+    "rate_date": "2026-02-09",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230345"
+  },
+  {
+    "rate_date": "2026-02-09",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.822712"
+  },
+  {
+    "rate_date": "2026-02-09",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.175036"
+  },
+  {
+    "rate_date": "2026-02-10",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.771695"
+  },
+  {
+    "rate_date": "2026-02-10",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.666485"
+  },
+  {
+    "rate_date": "2026-02-10",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.229747"
+  },
+  {
+    "rate_date": "2026-02-10",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.822634"
+  },
+  {
+    "rate_date": "2026-02-10",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.114046"
+  },
+  {
+    "rate_date": "2026-02-11",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.742976"
+  },
+  {
+    "rate_date": "2026-02-11",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.650905"
+  },
+  {
+    "rate_date": "2026-02-11",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.229116"
+  },
+  {
+    "rate_date": "2026-02-11",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.822293"
+  },
+  {
+    "rate_date": "2026-02-11",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "44.045808"
+  },
+  {
+    "rate_date": "2026-02-12",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.709640"
+  },
+  {
+    "rate_date": "2026-02-12",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.631122"
+  },
+  {
+    "rate_date": "2026-02-12",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.228466"
+  },
+  {
+    "rate_date": "2026-02-12",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.821657"
+  },
+  {
+    "rate_date": "2026-02-12",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.971261"
+  },
+  {
+    "rate_date": "2026-02-13",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.671874"
+  },
+  {
+    "rate_date": "2026-02-13",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.606951"
+  },
+  {
+    "rate_date": "2026-02-13",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.227814"
+  },
+  {
+    "rate_date": "2026-02-13",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.820693"
+  },
+  {
+    "rate_date": "2026-02-13",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.891609"
+  },
+  {
+    "rate_date": "2026-02-16",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.629996"
+  },
+  {
+    "rate_date": "2026-02-16",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.578287"
+  },
+  {
+    "rate_date": "2026-02-16",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.227176"
+  },
+  {
+    "rate_date": "2026-02-16",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.819371"
+  },
+  {
+    "rate_date": "2026-02-16",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.808285"
+  },
+  {
+    "rate_date": "2026-02-17",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.584461"
+  },
+  {
+    "rate_date": "2026-02-17",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.545120"
+  },
+  {
+    "rate_date": "2026-02-17",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.226568"
+  },
+  {
+    "rate_date": "2026-02-17",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.817664"
+  },
+  {
+    "rate_date": "2026-02-17",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.722906"
+  },
+  {
+    "rate_date": "2026-02-18",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.535843"
+  },
+  {
+    "rate_date": "2026-02-18",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.507537"
+  },
+  {
+    "rate_date": "2026-02-18",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.226006"
+  },
+  {
+    "rate_date": "2026-02-18",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.815551"
+  },
+  {
+    "rate_date": "2026-02-18",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.637211"
+  },
+  {
+    "rate_date": "2026-02-19",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.484829"
+  },
+  {
+    "rate_date": "2026-02-19",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.465731"
+  },
+  {
+    "rate_date": "2026-02-19",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.225504"
+  },
+  {
+    "rate_date": "2026-02-19",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.813014"
+  },
+  {
+    "rate_date": "2026-02-19",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.553001"
+  },
+  {
+    "rate_date": "2026-02-20",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.432197"
+  },
+  {
+    "rate_date": "2026-02-20",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.419995"
+  },
+  {
+    "rate_date": "2026-02-20",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.225073"
+  },
+  {
+    "rate_date": "2026-02-20",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.810042"
+  },
+  {
+    "rate_date": "2026-02-20",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.472070"
+  },
+  {
+    "rate_date": "2026-02-23",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.378795"
+  },
+  {
+    "rate_date": "2026-02-23",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.370725"
+  },
+  {
+    "rate_date": "2026-02-23",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224723"
+  },
+  {
+    "rate_date": "2026-02-23",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.806629"
+  },
+  {
+    "rate_date": "2026-02-23",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.396135"
+  },
+  {
+    "rate_date": "2026-02-24",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.325518"
+  },
+  {
+    "rate_date": "2026-02-24",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.318408"
+  },
+  {
+    "rate_date": "2026-02-24",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224460"
+  },
+  {
+    "rate_date": "2026-02-24",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.802780"
+  },
+  {
+    "rate_date": "2026-02-24",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.326773"
+  },
+  {
+    "rate_date": "2026-02-25",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.273276"
+  },
+  {
+    "rate_date": "2026-02-25",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.263621"
+  },
+  {
+    "rate_date": "2026-02-25",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224285"
+  },
+  {
+    "rate_date": "2026-02-25",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.798505"
+  },
+  {
+    "rate_date": "2026-02-25",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.265362"
+  },
+  {
+    "rate_date": "2026-02-26",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.222972"
+  },
+  {
+    "rate_date": "2026-02-26",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.207010"
+  },
+  {
+    "rate_date": "2026-02-26",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224199"
+  },
+  {
+    "rate_date": "2026-02-26",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.793820"
+  },
+  {
+    "rate_date": "2026-02-26",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.213031"
+  },
+  {
+    "rate_date": "2026-02-27",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.175470"
+  },
+  {
+    "rate_date": "2026-02-27",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.149285"
+  },
+  {
+    "rate_date": "2026-02-27",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224198"
+  },
+  {
+    "rate_date": "2026-02-27",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.788753"
+  },
+  {
+    "rate_date": "2026-02-27",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.170621"
+  },
+  {
+    "rate_date": "2026-03-02",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.131573"
+  },
+  {
+    "rate_date": "2026-03-02",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.091195"
+  },
+  {
+    "rate_date": "2026-03-02",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224275"
+  },
+  {
+    "rate_date": "2026-03-02",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.783335"
+  },
+  {
+    "rate_date": "2026-03-02",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.138661"
+  },
+  {
+    "rate_date": "2026-03-03",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.091992"
+  },
+  {
+    "rate_date": "2026-03-03",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "37.033517"
+  },
+  {
+    "rate_date": "2026-03-03",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224422"
+  },
+  {
+    "rate_date": "2026-03-03",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.777608"
+  },
+  {
+    "rate_date": "2026-03-03",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.117354"
+  },
+  {
+    "rate_date": "2026-03-04",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.057332"
+  },
+  {
+    "rate_date": "2026-03-04",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.977035"
+  },
+  {
+    "rate_date": "2026-03-04",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224628"
+  },
+  {
+    "rate_date": "2026-03-04",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.771618"
+  },
+  {
+    "rate_date": "2026-03-04",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.106587"
+  },
+  {
+    "rate_date": "2026-03-05",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.028070"
+  },
+  {
+    "rate_date": "2026-03-05",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.922521"
+  },
+  {
+    "rate_date": "2026-03-05",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.224883"
+  },
+  {
+    "rate_date": "2026-03-05",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.765418"
+  },
+  {
+    "rate_date": "2026-03-05",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.105944"
+  },
+  {
+    "rate_date": "2026-03-06",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.004545"
+  },
+  {
+    "rate_date": "2026-03-06",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.870714"
+  },
+  {
+    "rate_date": "2026-03-06",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.225174"
+  },
+  {
+    "rate_date": "2026-03-06",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.759065"
+  },
+  {
+    "rate_date": "2026-03-06",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.114739"
+  },
+  {
+    "rate_date": "2026-03-09",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.986949"
+  },
+  {
+    "rate_date": "2026-03-09",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.822307"
+  },
+  {
+    "rate_date": "2026-03-09",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.225490"
+  },
+  {
+    "rate_date": "2026-03-09",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.752622"
+  },
+  {
+    "rate_date": "2026-03-09",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.132060"
+  },
+  {
+    "rate_date": "2026-03-10",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.975331"
+  },
+  {
+    "rate_date": "2026-03-10",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.777926"
+  },
+  {
+    "rate_date": "2026-03-10",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.225821"
+  },
+  {
+    "rate_date": "2026-03-10",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.746152"
+  },
+  {
+    "rate_date": "2026-03-10",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.156823"
+  },
+  {
+    "rate_date": "2026-03-11",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.969592"
+  },
+  {
+    "rate_date": "2026-03-11",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.738117"
+  },
+  {
+    "rate_date": "2026-03-11",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.226160"
+  },
+  {
+    "rate_date": "2026-03-11",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.739723"
+  },
+  {
+    "rate_date": "2026-03-11",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.187828"
+  },
+  {
+    "rate_date": "2026-03-12",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.969500"
+  },
+  {
+    "rate_date": "2026-03-12",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.703334"
+  },
+  {
+    "rate_date": "2026-03-12",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.226498"
+  },
+  {
+    "rate_date": "2026-03-12",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.733400"
+  },
+  {
+    "rate_date": "2026-03-12",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.223821"
+  },
+  {
+    "rate_date": "2026-03-13",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.974702"
+  },
+  {
+    "rate_date": "2026-03-13",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.673929"
+  },
+  {
+    "rate_date": "2026-03-13",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.226831"
+  },
+  {
+    "rate_date": "2026-03-13",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.727251"
+  },
+  {
+    "rate_date": "2026-03-13",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.263561"
+  },
+  {
+    "rate_date": "2026-03-16",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.984744"
+  },
+  {
+    "rate_date": "2026-03-16",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.650144"
+  },
+  {
+    "rate_date": "2026-03-16",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.227159"
+  },
+  {
+    "rate_date": "2026-03-16",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.721339"
+  },
+  {
+    "rate_date": "2026-03-16",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.305872"
+  },
+  {
+    "rate_date": "2026-03-17",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "33.999088"
+  },
+  {
+    "rate_date": "2026-03-17",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.632111"
+  },
+  {
+    "rate_date": "2026-03-17",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.227479"
+  },
+  {
+    "rate_date": "2026-03-17",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.715725"
+  },
+  {
+    "rate_date": "2026-03-17",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.349702"
+  },
+  {
+    "rate_date": "2026-03-18",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.017139"
+  },
+  {
+    "rate_date": "2026-03-18",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.619849"
+  },
+  {
+    "rate_date": "2026-03-18",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.227795"
+  },
+  {
+    "rate_date": "2026-03-18",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.710467"
+  },
+  {
+    "rate_date": "2026-03-18",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.394161"
+  },
+  {
+    "rate_date": "2026-03-19",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.038270"
+  },
+  {
+    "rate_date": "2026-03-19",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.613266"
+  },
+  {
+    "rate_date": "2026-03-19",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.228109"
+  },
+  {
+    "rate_date": "2026-03-19",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.705615"
+  },
+  {
+    "rate_date": "2026-03-19",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.438558"
+  },
+  {
+    "rate_date": "2026-03-20",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.061848"
+  },
+  {
+    "rate_date": "2026-03-20",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.612170"
+  },
+  {
+    "rate_date": "2026-03-20",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.228426"
+  },
+  {
+    "rate_date": "2026-03-20",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.701215"
+  },
+  {
+    "rate_date": "2026-03-20",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.482421"
+  },
+  {
+    "rate_date": "2026-03-23",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.087255"
+  },
+  {
+    "rate_date": "2026-03-23",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.616274"
+  },
+  {
+    "rate_date": "2026-03-23",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.228752"
+  },
+  {
+    "rate_date": "2026-03-23",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.697305"
+  },
+  {
+    "rate_date": "2026-03-23",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.525499"
+  },
+  {
+    "rate_date": "2026-03-24",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.113918"
+  },
+  {
+    "rate_date": "2026-03-24",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.625209"
+  },
+  {
+    "rate_date": "2026-03-24",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.229090"
+  },
+  {
+    "rate_date": "2026-03-24",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.693915"
+  },
+  {
+    "rate_date": "2026-03-24",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.567758"
+  },
+  {
+    "rate_date": "2026-03-25",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.141322"
+  },
+  {
+    "rate_date": "2026-03-25",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.638538"
+  },
+  {
+    "rate_date": "2026-03-25",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.229445"
+  },
+  {
+    "rate_date": "2026-03-25",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.691068"
+  },
+  {
+    "rate_date": "2026-03-25",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.609362"
+  },
+  {
+    "rate_date": "2026-03-26",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.169034"
+  },
+  {
+    "rate_date": "2026-03-26",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.655773"
+  },
+  {
+    "rate_date": "2026-03-26",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.229819"
+  },
+  {
+    "rate_date": "2026-03-26",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.688779"
+  },
+  {
+    "rate_date": "2026-03-26",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.650634"
+  },
+  {
+    "rate_date": "2026-03-27",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.196710"
+  },
+  {
+    "rate_date": "2026-03-27",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.676389"
+  },
+  {
+    "rate_date": "2026-03-27",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230213"
+  },
+  {
+    "rate_date": "2026-03-27",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.687052"
+  },
+  {
+    "rate_date": "2026-03-27",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.692023"
+  },
+  {
+    "rate_date": "2026-03-30",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.224104"
+  },
+  {
+    "rate_date": "2026-03-30",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.699843"
+  },
+  {
+    "rate_date": "2026-03-30",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.230626"
+  },
+  {
+    "rate_date": "2026-03-30",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.685886"
+  },
+  {
+    "rate_date": "2026-03-30",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.734046"
+  },
+  {
+    "rate_date": "2026-03-31",
+    "base_currency": "USD",
+    "quote_currency": "THB",
+    "rate": "34.251075"
+  },
+  {
+    "rate_date": "2026-03-31",
+    "base_currency": "EUR",
+    "quote_currency": "THB",
+    "rate": "36.725592"
+  },
+  {
+    "rate_date": "2026-03-31",
+    "base_currency": "JPY",
+    "quote_currency": "THB",
+    "rate": "0.231055"
+  },
+  {
+    "rate_date": "2026-03-31",
+    "base_currency": "CNY",
+    "quote_currency": "THB",
+    "rate": "4.685270"
+  },
+  {
+    "rate_date": "2026-03-31",
+    "base_currency": "GBP",
+    "quote_currency": "THB",
+    "rate": "43.777237"
+  }
+]
