@@ -1,0 +1,21 @@
+version: 2
+
+seeds:
+  - name: dim_currency
+    description: >
+      Reference dimension table of ISO 4217 3-letter currency codes tracked by the
+      Thai economic FX pipeline, with English and Thai display names.
+    columns:
+      - name: code
+        description: "ISO 4217 3-letter currency code (e.g., USD, EUR, JPY, CNY, GBP, THB)."
+        data_tests:
+          - not_null
+          - unique
+      - name: name_en
+        description: "Currency name in English."
+        data_tests:
+          - not_null
+      - name: name_th
+        description: "Currency name in Thai."
+        data_tests:
+          - not_null

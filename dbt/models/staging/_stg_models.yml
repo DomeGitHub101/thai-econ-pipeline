@@ -1,0 +1,53 @@
+version: 2
+
+models:
+  - name: stg_fx_rates
+    description: >
+      Cleaned, typed, and deduplicated daily FX rates from raw.fx_rates.
+      Deduplicated on (rate_date, base_currency, quote_currency) with deterministic
+      source priority: 'bot' > 'frankfurter' > any other source, breaking ties by
+      most recent ingested_at.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - rate_date
+              - base_currency
+              - quote_currency
+    columns:
+      - name: rate_date
+        description: "Observation date of the exchange rate."
+        data_tests:
+          - not_null
+      - name: base_currency
+        description: "Normalized uppercase ISO 4217 3-letter base currency code."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_currency')
+                field: code
+      - name: quote_currency
+        description: "Normalized uppercase ISO 4217 3-letter quote currency code (THB)."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_currency')
+                field: code
+      - name: rate
+        description: "Exchange rate as THB per 1 unit of base_currency (numeric(18, 6))."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: false
+      - name: source
+        description: "Winning data source after deduplication ('bot', 'frankfurter', or other)."
+        data_tests:
+          - not_null
+      - name: ingested_at
+        description: "Timestamp when the winning record was ingested."
+        data_tests:
+          - not_null
