@@ -11,7 +11,26 @@ from dagster import Backoff, Jitter, RetryPolicy
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 ORCHESTRATION_DIR = PACKAGE_DIR.parent
-REPO_ROOT = Path(os.environ.get("THAI_ECON_REPO_ROOT", str(ORCHESTRATION_DIR.parent))).resolve()
+
+
+def _detect_repo_root() -> Path:
+    """Locate the repository root for both editable and wheel/site-packages installs."""
+    env_root = os.environ.get("THAI_ECON_REPO_ROOT")
+    if env_root:
+        return Path(env_root).resolve()
+
+    candidate = ORCHESTRATION_DIR.parent
+    if (candidate / "dbt").is_dir() or (candidate / "CONTRACTS.md").is_file():
+        return candidate
+
+    cwd = Path.cwd().resolve()
+    if (cwd / "dbt").is_dir() or (cwd / "CONTRACTS.md").is_file():
+        return cwd
+
+    return candidate
+
+
+REPO_ROOT = _detect_repo_root()
 
 DBT_PROJECT_DIR = Path(os.environ.get("DBT_PROJECT_DIR", str(REPO_ROOT / "dbt"))).resolve()
 DBT_PROFILES_DIR = Path(os.environ.get("DBT_PROFILES_DIR", str(DBT_PROJECT_DIR))).resolve()

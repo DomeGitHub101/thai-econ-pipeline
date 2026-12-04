@@ -18,11 +18,12 @@ from thai_econ_orchestration.assets import raw_fx_rates, thai_econ_dbt_assets
 from thai_econ_orchestration.checks import soda_fx_quality_checks
 from thai_econ_orchestration.constants import (
     DEFAULT_RETRY_POLICY,
-    ORCHESTRATION_DIR,
     SCHEDULE_CRON,
     SCHEDULE_TIMEZONE,
     get_dbt_manifest_path,
 )
+
+ORCHESTRATION_ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_definitions_load_cleanly() -> None:
@@ -131,7 +132,7 @@ def test_manifest_resolution_uses_fallback_when_absent(monkeypatch, tmp_path: Pa
 
 def test_dagster_and_workspace_yaml_valid() -> None:
     """dagster.yaml and workspace.yaml parse cleanly and match Postgres/module contracts."""
-    dagster_cfg = yaml.safe_load((ORCHESTRATION_DIR / "dagster.yaml").read_text(encoding="utf-8"))
+    dagster_cfg = yaml.safe_load((ORCHESTRATION_ROOT / "dagster.yaml").read_text(encoding="utf-8"))
     for section, expected_class in [
         ("run_storage", "PostgresRunStorage"),
         ("event_log_storage", "PostgresEventLogStorage"),
@@ -146,6 +147,6 @@ def test_dagster_and_workspace_yaml_valid() -> None:
         assert pg["password"] == {"env": "POSTGRES_PASSWORD"}
 
     workspace_cfg = yaml.safe_load(
-        (ORCHESTRATION_DIR / "workspace.yaml").read_text(encoding="utf-8")
+        (ORCHESTRATION_ROOT / "workspace.yaml").read_text(encoding="utf-8")
     )
     assert workspace_cfg["load_from"] == [{"python_module": "thai_econ_orchestration"}]
